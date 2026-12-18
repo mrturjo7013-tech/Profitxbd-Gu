@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Vela</string>
+    <string name="search_hint">খুঁজুন বা URL লিখুন</string>
+    <string name="new_tab">নতুন ট্যাব</string>
+    <string name="incognito_tab">ইনকগনিটো</string>
+    <string name="cookies_title">কুকিজ</string>
+    <string name="copy_all">সব কপি</string>
+    <string name="copy_json">JSON কপি</string>
+    <string name="add_cookie">কুকিজ যোগ করুন</string>
+    <string name="clear_site_cookies">কুকিজ মুছুন</string>
+    <string name="cookies_copied">কুকিজ ক্লিপবোর্ডে কপি করা হয়েছে</string>
+    <string name="json_copied">JSON কুকিজ কপি করা হয়েছে</string>
+    <string name="url_copied">লিংক কপি করা হয়েছে</string>
+    <string name="bookmark_added">বুকমার্কে যোগ হয়েছে</string>
+    <string name="bookmark_removed">বুকমার্ক সরানো হয়েছে</string>
+    <string name="bookmarks_title">বুকমার্ক</string>
+    <string name="history_title">ইতিহাস</string>
+    <string name="settings_title">সেটিংস</string>
+    <string name="tabs_title">ট্যাব</string>
+    <string name="cd_back">পিছনে</string>
+    <string name="cd_forward">সামনে</string>
+    <string name="cd_reload">রিলোড</string>
+    <string name="cd_stop">থামান</string>
+    <string name="cd_home">হোম</string>
+    <string name="cd_tabs">ট্যাব সমূহ</string>
+    <string name="cd_menu">মেনু</string>
+    <string name="cd_cookies">কুকিজ দেখুন ও কপি করুন</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_clear">মুছুন</string>
+    <string name="cd_copy">কপি</string>
+    <string name="cd_share">শেয়ার</string>
+    <string name="cd_bookmark">বুকমার্ক</string>
+    <string name="cd_paste_go">পেস্ট ও যান</string>
+</resources>

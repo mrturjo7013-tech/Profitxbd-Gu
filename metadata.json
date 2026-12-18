@@ -1,0 +1,6 @@
+{
+  "name": "Vela Browser",
+  "description": "একটি দ্রুত ও সুন্দর ব্রাউজার, Via-এর মতো এক ট্যাপে কুকিজ দেখা, কপি, এডিট ও ম্যানেজ করার সুবিধাসহ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
